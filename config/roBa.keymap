@@ -84,10 +84,10 @@
 
         MOUSE {
             bindings = <
-&kp ESCAPE        &kp LC(LS(TAB))         &kp PRINTSCREEN  &kp LC(TAB)              &trans                                                 &trans  &trans    &mkp MB4  &trans    &kp BACKSPACE
-&kp TAB           &kp LEFT_ARROW          &trans           &kp RIGHT_ARROW          &kp END  &trans      &trans                            &trans  &mkp MB1  &trans    &mkp MB2  &kp GRAVE
-&kp LEFT_SHIFT    &kp LG(LS(LEFT_ARROW))  &trans           &kp LG(LS(RIGHT_ARROW))  &trans   &trans      &trans                            &trans  &trans    &mkp MB5  &trans    &kp FSLH
-&kp LEFT_CONTROL  &trans                  &kp LEFT_ALT     &trans                   &trans   &trans      &lt_to_layer_0 3 INTERNATIONAL_5  &trans                                &kp RSHIFT
+&kp ESCAPE        &kp LC(LS(TAB))         &kp PRINTSCREEN  &kp LC(TAB)              &trans                                                    &trans  &trans    &mkp MB4  &trans    &kp BACKSPACE
+&kp TAB           &kp LEFT_ARROW          &trans           &kp RIGHT_ARROW          &kp END  &trans         &trans                            &trans  &mkp MB1  &trans    &mkp MB2  &kp GRAVE
+&kp LEFT_SHIFT    &kp LG(LS(LEFT_ARROW))  &trans           &kp LG(LS(RIGHT_ARROW))  &trans   &trans         &trans                            &trans  &trans    &mkp MB5  &trans    &kp FSLH
+&kp LEFT_CONTROL  &trans                  &kp LEFT_ALT     &trans                   &trans   &kp MINUS      &lt_to_layer_0 3 INTERNATIONAL_5  &trans                                &kp RSHIFT
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
